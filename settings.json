@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "MazurySMP.aternos.me:52966",
+    "port": 52966,
     "version": "",
     "try-creative": false
   },
